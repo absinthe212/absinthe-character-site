@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>absinthe | 角色站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="visitor-page">
+    <div class="tear-intro" aria-hidden="true">
+      <div class="tear-panel tear-left"></div>
+      <div class="tear-panel tear-right"></div>
+      <div class="tear-photo"></div>
+      <div class="tear-light"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="absinthe 首页">absinthe</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#songs">歌曲</a>
+        <a href="#videos">视频</a>
+        <a href="#gallery">图片</a>
+        <a href="#wallpapers">背景</a>
+        <a href="#lore">设定</a>
+        <a href="#messages">留言</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="assets/character.png" alt="absinthe 角色主视觉" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Original Character Archive</p>
+          <h1 id="hero-title">absinthe</h1>
+          <p class="hero-copy">原创角色 absinthe 的图片、歌曲、视频、背景图、设定和留言收藏站。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#gallery">进入图库</a>
+            <a class="button ghost" href="#songs">查看歌曲</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band">
+        <div class="portrait-panel">
+          <img src="assets/character.png" alt="absinthe 角色头像" />
+        </div>
+        <div class="intro-copy">
+          <p class="section-kicker">Character Profile</p>
+          <h2>absinthe 的专属收藏空间</h2>
+          <p>这里用于整理角色相关的图片、音乐、背景图、设定资料和访客留言。</p>
+          <dl class="stats">
+            <div>
+              <dt>全名</dt>
+              <dd>absinthe</dd>
+            </div>
+            <div>
+              <dt>视觉关键词</dt>
+              <dd>黑发 / 红瞳 / 尖牙 / 夜色</dd>
+            </div>
+            <div>
+              <dt>站点内容</dt>
+              <dd>歌曲、图库、背景图、设定、留言</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section" id="songs">
+        <div class="section-heading">
+          <p class="section-kicker">Songs</p>
+          <h2>角色歌曲</h2>
+        </div>
+        <div class="song-grid" id="songGrid">
+          <article class="song-card featured">
+            <div>
+              <p class="song-tag">Default</p>
+              <h3>歌曲栏位</h3>
+              <p>管理员上传音乐后，会显示在这里。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section video-section" id="videos">
+        <div class="section-heading">
+          <p class="section-kicker">Videos</p>
+          <h2>视频收藏</h2>
+        </div>
+        <div class="video-grid" id="videoGrid">
+          <article class="video-empty">
+            <p>管理员上传视频后，会显示在这里。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section gallery-section" id="gallery">
+        <div class="section-heading">
+          <p class="section-kicker">Gallery</p>
+          <h2>图片收藏</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-main">
+            <img src="assets/character.png" alt="absinthe 原始角色图" />
+            <figcaption>原始设定图</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/gallery-rainy-night.png" alt="absinthe 上传示例图一" />
+            <figcaption>图集示例</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/music-cover-stage.png" alt="absinthe 上传示例图二" />
+            <figcaption>封面示例</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/wallpaper-moon-city.png" alt="absinthe 上传示例图三" />
+            <figcaption>背景示例</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="content-section" id="wallpapers">
+        <div class="section-heading">
+          <p class="section-kicker">Wallpapers</p>
+          <h2>背景图</h2>
+        </div>
+        <div class="wallpaper-strip" id="wallpaperGrid">
+          <a class="wallpaper night" href="assets/character.png" download>
+            <span>默认背景</span>
+            <strong>Portrait</strong>
+          </a>
+          <a class="wallpaper crimson" href="assets/wallpaper-moon-city.png" download>
+            <span>默认背景</span>
+            <strong>Landscape</strong>
+          </a>
+          <a class="wallpaper ivory" href="assets/music-cover-stage.png" download>
+            <span>默认封面</span>
+            <strong>Cover</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="content-section lore-section" id="lore">
+        <div class="section-heading">
+          <p class="section-kicker">Lore</p>
+          <h2>角色设定</h2>
+        </div>
+        <div class="lore-layout">
+          <article>
+            <h3>基础信息</h3>
+            <p>角色全名：absinthe。</p>
+          </article>
+          <article>
+            <h3>视觉信息</h3>
+            <p>黑发、红瞳、尖牙。</p>
+          </article>
+          <article>
+            <h3>补充设定</h3>
+            <p>后续可继续补充。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section messages-section" id="messages">
+        <div class="section-heading">
+          <p class="section-kicker">Guestbook</p>
+          <h2>留言区</h2>
+        </div>
+        <div class="message-layout">
+          <form class="message-form" id="messageForm">
+            <label>
+              昵称
+              <input id="nameInput" name="name" maxlength="20" placeholder="写一个名字" required />
+            </label>
+            <label>
+              留言
+              <textarea id="messageInput" name="message" maxlength="180" placeholder="给 absinthe 留句话" required></textarea>
+            </label>
+            <p class="form-error" id="messageError" role="alert"></p>
+            <button class="button primary" type="submit">发布留言</button>
+          </form>
+          <div class="message-list" id="messageList" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>absinthe Character Archive</span>
+      <a href="admin.html">管理员入口</a>
+    </footer>
+
+    <script src="media-store.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

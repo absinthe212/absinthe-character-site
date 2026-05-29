@@ -1,0 +1,15 @@
+{
+  "name": "absinthe-character-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy --prod"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.87.1"
+  },
+  "devDependencies": {
+    "vercel": "^50.0.0"
+  }
+}
